@@ -5,6 +5,7 @@ import { Calendar } from '@/components/ui/calendar';
 import type { Event } from '@/types';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../ui/card';
 import { Badge } from '../ui/badge';
+import { ko } from 'date-fns/locale';
 
 interface EventCalendarProps {
   events: Event[];
@@ -27,7 +28,7 @@ export function EventCalendar({ events }: EventCalendarProps) {
           selected={date}
           onSelect={setDate}
           className="rounded-md"
-          locale="ko"
+          locale={ko}
           modifiers={{
             event: eventDates,
           }}
