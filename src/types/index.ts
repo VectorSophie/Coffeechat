@@ -26,7 +26,7 @@ export type Event = {
   title: string;
   date: Date;
   description: string;
-  type: 'Coffee Chat' | 'Workshop' | 'Exhibition Opening';
+  type: '커피챗' | '워크숍' | '전시회 오프닝';
   location: string;
   isVirtual: boolean;
 };

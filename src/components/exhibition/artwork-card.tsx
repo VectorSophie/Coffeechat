@@ -26,12 +26,12 @@ export function ArtworkCard({ artwork }: ArtworkCardProps) {
         </CardHeader>
         <CardContent className="p-4 flex-grow">
           <CardTitle className="text-xl font-headline mb-1">{artwork.title}</CardTitle>
-          <p className="text-sm text-muted-foreground">by {artwork.artistName}</p>
+          <p className="text-sm text-muted-foreground">작가: {artwork.artistName}</p>
         </CardContent>
         <CardFooter className="p-4 flex justify-between items-center">
           <Badge variant="secondary">{artwork.medium}</Badge>
           <div className="flex items-center text-primary group-hover:text-accent">
-            <span className="text-sm font-semibold">View Details</span>
+            <span className="text-sm font-semibold">상세 보기</span>
             <ArrowRight className="w-4 h-4 ml-1 transition-transform duration-300 group-hover:translate-x-1" />
           </div>
         </CardFooter>

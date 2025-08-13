@@ -9,10 +9,10 @@ import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Logo } from '../logo';
 
 const navLinks = [
-  { href: '/exhibition', label: 'Exhibition', icon: <Palette className="w-4 h-4" /> },
-  { href: '/events', label: 'Events', icon: <CalendarHeart className="w-4 h-4" /> },
-  { href: '/community', label: 'Community', icon: <Users className="w-4 h-4" /> },
-  { href: '/messages', label: 'Messages', icon: <MessageSquare className="w-4 h-4" /> },
+  { href: '/exhibition', label: '전시회', icon: <Palette className="w-4 h-4" /> },
+  { href: '/events', label: '이벤트', icon: <CalendarHeart className="w-4 h-4" /> },
+  { href: '/community', label: '커뮤니티', icon: <Users className="w-4 h-4" /> },
+  { href: '/messages', label: '메시지', icon: <MessageSquare className="w-4 h-4" /> },
 ];
 
 export function Header() {
@@ -54,7 +54,7 @@ export function Header() {
             <SheetTrigger asChild>
               <Button variant="ghost" size="icon">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle Menu</span>
+                <span className="sr-only">메뉴 열기</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="left" className="w-full max-w-sm p-4">
@@ -75,7 +75,7 @@ export function Header() {
           <Button asChild variant="ghost" size="icon">
             <Link href="/profile">
               <UserCircle className="h-6 w-6" />
-              <span className="sr-only">Profile</span>
+              <span className="sr-only">프로필</span>
             </Link>
           </Button>
         </div>

@@ -29,7 +29,7 @@ export function UserProfileCard({ user }: UserProfileCardProps) {
           {user.skills.slice(0, 2).map(skill => <Badge key={skill} variant="secondary">{skill}</Badge>)}
         </div>
         <Button asChild className="w-full">
-            <Link href="/profile">View Profile</Link>
+            <Link href="/profile">프로필 보기</Link>
         </Button>
       </CardFooter>
     </Card>

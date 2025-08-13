@@ -18,8 +18,8 @@ export function EventCalendar({ events }: EventCalendarProps) {
   return (
     <Card>
       <CardHeader>
-        <CardTitle className="font-headline">Calendar</CardTitle>
-        <CardDescription>Select a date to see events.</CardDescription>
+        <CardTitle className="font-headline">캘린더</CardTitle>
+        <CardDescription>날짜를 선택하여 이벤트를 확인하세요.</CardDescription>
       </CardHeader>
       <CardContent className="flex justify-center">
         <Calendar
@@ -27,6 +27,7 @@ export function EventCalendar({ events }: EventCalendarProps) {
           selected={date}
           onSelect={setDate}
           className="rounded-md"
+          locale="ko"
           modifiers={{
             event: eventDates,
           }}

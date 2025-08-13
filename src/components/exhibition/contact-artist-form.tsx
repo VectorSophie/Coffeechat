@@ -11,9 +11,9 @@ import { useToast } from '@/hooks/use-toast';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../ui/card';
 
 const formSchema = z.object({
-  name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
-  email: z.string().email({ message: 'Please enter a valid email.' }),
-  message: z.string().min(10, { message: 'Message must be at least 10 characters.' }),
+  name: z.string().min(2, { message: '이름은 2자 이상이어야 합니다.' }),
+  email: z.string().email({ message: '유효한 이메일을 입력해주세요.' }),
+  message: z.string().min(10, { message: '메시지는 10자 이상이어야 합니다.' }),
 });
 
 interface ContactArtistFormProps {
@@ -28,15 +28,15 @@ export function ContactArtistForm({ artistName, artworkTitle }: ContactArtistFor
     defaultValues: {
       name: '',
       email: '',
-      message: `I'm interested in your piece, "${artworkTitle}".`,
+      message: `작가님의 작품 "${artworkTitle}"에 관심이 있습니다.`,
     },
   });
 
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
     toast({
-      title: 'Message Sent!',
-      description: `Your message has been sent to ${artistName}.`,
+      title: '메시지 전송 완료!',
+      description: `${artistName}님에게 메시지가 전송되었습니다.`,
     });
     form.reset();
   }
@@ -44,8 +44,8 @@ export function ContactArtistForm({ artistName, artworkTitle }: ContactArtistFor
   return (
     <Card className="bg-card/80">
       <CardHeader>
-        <CardTitle className="font-headline">Contact {artistName}</CardTitle>
-        <CardDescription>Interested in this piece? Send a message to the artist.</CardDescription>
+        <CardTitle className="font-headline">{artistName}에게 연락하기</CardTitle>
+        <CardDescription>이 작품에 관심이 있으신가요? 작가에게 메시지를 보내보세요.</CardDescription>
       </CardHeader>
       <CardContent>
         <Form {...form}>
@@ -55,9 +55,9 @@ export function ContactArtistForm({ artistName, artworkTitle }: ContactArtistFor
               name="name"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Your Name</FormLabel>
+                  <FormLabel>이름</FormLabel>
                   <FormControl>
-                    <Input placeholder="John Doe" {...field} />
+                    <Input placeholder="홍길동" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -68,7 +68,7 @@ export function ContactArtistForm({ artistName, artworkTitle }: ContactArtistFor
               name="email"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Your Email</FormLabel>
+                  <FormLabel>이메일</FormLabel>
                   <FormControl>
                     <Input placeholder="john.doe@example.com" {...field} />
                   </FormControl>
@@ -81,15 +81,15 @@ export function ContactArtistForm({ artistName, artworkTitle }: ContactArtistFor
               name="message"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Message</FormLabel>
+                  <FormLabel>메시지</FormLabel>
                   <FormControl>
-                    <Textarea placeholder="Tell the artist what you think..." className="min-h-[100px]" {...field} />
+                    <Textarea placeholder="작가에게 전하고 싶은 말을 적어주세요..." className="min-h-[100px]" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
               )}
             />
-            <Button type="submit" className="w-full">Send Message</Button>
+            <Button type="submit" className="w-full">메시지 보내기</Button>
           </form>
         </Form>
       </CardContent>

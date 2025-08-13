@@ -9,29 +9,29 @@ import { Separator } from '@/components/ui/separator';
 const events: Event[] = [
   {
     id: '1',
-    title: 'Virtual Coffee with Creatives',
+    title: '창작자들과의 가상 커피챗',
     date: new Date(new Date().setDate(new Date().getDate() + 3)),
-    description: 'An informal chat to meet other artists and designers.',
-    type: 'Coffee Chat',
+    description: '다른 예술가 및 디자이너들과 만나기 위한 비공식적인 대화 시간입니다.',
+    type: '커피챗',
     location: 'Google Meet',
     isVirtual: true,
   },
   {
     id: '2',
-    title: 'ESG Impact Workshop',
+    title: 'ESG 영향 워크숍',
     date: new Date(new Date().setDate(new Date().getDate() + 7)),
-    description: 'Learn how to integrate social good into your creative projects.',
-    type: 'Workshop',
-    location: '123 Main St, Anytown',
+    description: '창의적인 프로젝트에 사회적 가치를 통합하는 방법을 배워보세요.',
+    type: '워크숍',
+    location: '서울시 강남구 테헤란로 123',
     isVirtual: false,
   },
   {
     id: '3',
-    title: 'Exhibition Opening: "Chromatic Aberration"',
+    title: '전시회 오프닝: "색수차"',
     date: new Date(new Date().setDate(new Date().getDate() + 15)),
-    description: "Celebrate the launch of Jane Doe's new exhibition.",
-    type: 'Exhibition Opening',
-    location: 'Community Art Gallery',
+    description: "제인 도의 새 전시회 개막을 축하해주세요.",
+    type: '전시회 오프닝',
+    location: '커뮤니티 아트 갤러리',
     isVirtual: false,
   },
 ];
@@ -41,13 +41,13 @@ export default function EventsPage() {
     <div className="container mx-auto px-4 py-8">
       <div className="flex flex-col md:flex-row justify-between items-start md:items-center mb-8 gap-4">
         <div>
-          <h1 className="text-4xl font-bold font-headline">Events & Scheduling</h1>
+          <h1 className="text-4xl font-bold font-headline">이벤트 & 일정</h1>
           <p className="text-lg text-muted-foreground">
-            Connect with the community through workshops, talks, and coffee chats.
+            워크숍, 강연, 커피챗을 통해 커뮤니티와 연결되세요.
           </p>
         </div>
         <Button>
-          <CalendarPlus className="mr-2 h-4 w-4" /> Schedule an Event
+          <CalendarPlus className="mr-2 h-4 w-4" /> 이벤트 예약하기
         </Button>
       </div>
 
@@ -55,8 +55,8 @@ export default function EventsPage() {
         <div className="md:col-span-2">
            <Card>
             <CardHeader>
-              <CardTitle className="font-headline">Upcoming Events</CardTitle>
-              <CardDescription>Join us for our next gathering.</CardDescription>
+              <CardTitle className="font-headline">예정된 이벤트</CardTitle>
+              <CardDescription>다음 모임에 참여하세요.</CardDescription>
             </CardHeader>
             <CardContent>
               <div className="space-y-6">
@@ -64,12 +64,12 @@ export default function EventsPage() {
                   <div key={event.id}>
                     <div className="flex flex-col sm:flex-row gap-4">
                        <div className="flex-shrink-0 text-center sm:text-left">
-                          <p className="text-lg font-bold text-primary">{event.date.toLocaleDateString('en-US', { month: 'short' })}</p>
+                          <p className="text-lg font-bold text-primary">{event.date.toLocaleDateString('ko-KR', { month: 'short' })}</p>
                           <p className="text-3xl font-bold">{event.date.getDate()}</p>
                        </div>
                        <div className="flex-grow">
                           <div className="flex items-center gap-2 mb-1">
-                             <Badge variant={event.type === 'Workshop' ? 'default' : 'secondary'}>{event.type}</Badge>
+                             <Badge variant={event.type === '워크숍' ? 'default' : 'secondary'}>{event.type}</Badge>
                              <div className="flex items-center text-muted-foreground text-sm gap-1">
                                 {event.isVirtual ? <Video className="w-4 h-4"/> : <MapPin className="w-4 h-4" />}
                                 <span>{event.location}</span>
@@ -78,7 +78,7 @@ export default function EventsPage() {
                           <h3 className="text-xl font-bold font-headline">{event.title}</h3>
                           <p className="text-muted-foreground text-sm mb-3">{event.description}</p>
                           <Button size="sm">
-                             {event.isVirtual ? "Get Meet Link" : "RSVP"}
+                             {event.isVirtual ? "Meet 링크 받기" : "참석 예약"}
                           </Button>
                        </div>
                     </div>

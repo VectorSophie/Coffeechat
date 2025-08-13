@@ -8,17 +8,17 @@ import { cn } from "@/lib/utils";
 import { Search, Send, Smile } from "lucide-react";
 
 const conversations = [
-    { id: 1, name: 'Jane Doe', lastMessage: 'Sure, I can send over the details.', avatar: 'https://placehold.co/100x100.png', aiHint: 'portrait photography' },
-    { id: 2, name: 'John Smith', lastMessage: 'That sounds great! Let\'s connect next week.', avatar: 'https://placehold.co/100x100.png', aiHint: 'professional headshot' },
-    { id: 3, name: 'Alex Ray', lastMessage: 'Can you review this code?', avatar: 'https://placehold.co/100x100.png', aiHint: 'developer portrait' },
+    { id: 1, name: '제인 도', lastMessage: '네, 자세한 내용 보내드릴게요.', avatar: 'https://placehold.co/100x100.png', aiHint: 'portrait photography' },
+    { id: 2, name: '존 스미스', lastMessage: '좋아요! 다음 주에 연락해요.', avatar: 'https://placehold.co/100x100.png', aiHint: 'professional headshot' },
+    { id: 3, name: '알렉스 레이', lastMessage: '이 코드 검토해 주실 수 있나요?', avatar: 'https://placehold.co/100x100.png', aiHint: 'developer portrait' },
 ];
 
 const messages = [
-    { id: 1, sender: 'Jane Doe', text: 'Hey there! I saw your message about my piece "Chromatic Aberration". Thanks for your interest!', isOwn: false },
-    { id: 2, sender: 'You', text: 'Hi Jane! It\'s an amazing piece. I was wondering if it\'s still available?', isOwn: true },
-    { id: 3, sender: 'Jane Doe', text: 'It is! I\'m so glad you like it. I can provide more details about shipping and payment if you\'d like.', isOwn: false },
-    { id: 4, sender: 'You', text: 'That would be perfect, thank you!', isOwn: true },
-    { id: 5, sender: 'Jane Doe', text: 'Sure, I can send over the details.', isOwn: false },
+    { id: 1, sender: '제인 도', text: '안녕하세요! 제 작품 "색수차"에 대한 메시지 봤어요. 관심 가져주셔서 감사합니다!', isOwn: false },
+    { id: 2, sender: '나', text: '안녕하세요, 제인님! 정말 멋진 작품이에요. 아직 구매 가능한가요?', isOwn: true },
+    { id: 3, sender: '제인 도', text: '네, 가능합니다! 마음에 드셨다니 기쁘네요. 원하시면 배송 및 결제에 대한 자세한 정보를 드릴 수 있어요.', isOwn: false },
+    { id: 4, sender: '나', text: '네, 그렇게 해주시면 정말 좋겠어요. 감사합니다!', isOwn: true },
+    { id: 5, sender: '제인 도', text: '네, 자세한 내용 보내드릴게요.', isOwn: false },
 ];
 
 
@@ -27,10 +27,10 @@ export function ChatInterface() {
         <div className="h-[calc(100vh-4rem)] flex">
             <aside className="w-1/4 min-w-[280px] max-w-[350px] bg-card border-r flex flex-col">
                 <div className="p-4 border-b">
-                    <h2 className="text-2xl font-bold font-headline">Messages</h2>
+                    <h2 className="text-2xl font-bold font-headline">메시지</h2>
                      <div className="relative mt-2">
                         <Search className="absolute left-2.5 top-2.5 h-4 w-4 text-muted-foreground" />
-                        <Input placeholder="Search messages..." className="pl-8" />
+                        <Input placeholder="메시지 검색..." className="pl-8" />
                     </div>
                 </div>
                 <ScrollArea className="flex-1">
@@ -75,7 +75,7 @@ export function ChatInterface() {
                 </ScrollArea>
                 <footer className="p-4 border-t bg-background">
                      <div className="relative">
-                        <Input placeholder="Type a message..." className="pr-24" />
+                        <Input placeholder="메시지를 입력하세요..." className="pr-24" />
                         <div className="absolute right-2 top-1/2 -translate-y-1/2 flex items-center">
                             <Button variant="ghost" size="icon" className="text-muted-foreground">
                                 <Smile />
