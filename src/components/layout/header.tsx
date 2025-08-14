@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Coffee, Palette, CalendarHeart, Users, MessageSquare, UserCircle, Menu } from 'lucide-react';
+import { Palette, CalendarHeart, Users, MessageSquare, UserCircle, Menu } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
@@ -25,7 +25,7 @@ export function Header() {
         asChild
         variant="ghost"
         className={cn(
-          'justify-start gap-2',
+          'justify-start gap-2 text-울림아트',
           pathname === href
             ? 'bg-accent text-accent-foreground'
             : '',

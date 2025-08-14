@@ -16,7 +16,7 @@ export default function Home() {
                   연결하고, 창조하고, 영감을 주세요
                 </h1>
                 <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                  ESG 커피 커넥트는 의미 있는 연결을 위한 플랫폼으로, 다양한 창작자들의 예술을 선보이고 포용적인 커뮤니티를 육성합니다.
+                  울림아트는 의미 있는 연결을 위한 플랫폼으로, 다양한 창작자들의 예술을 선보이고 포용적인 커뮤니티를 육성합니다.
                 </p>
               </div>
               <div className="flex flex-col gap-2 min-[400px]:flex-row">
@@ -33,12 +33,12 @@ export default function Home() {
               </div>
             </div>
             <Image
-              src="https://placehold.co/600x600.png"
-              width="600"
-              height="600"
-              alt="Hero"
+              src="/images/main.png"
+              width={1700}
+              height={1000}
+              alt="Preparing"
               data-ai-hint="diverse people talking"
-              className="mx-auto aspect-square overflow-hidden rounded-xl object-cover sm:w-full lg:order-last"
+              className="mx-auto overflow-hidden rounded-xl object-contain sm:w-full lg:order-last"
             />
           </div>
         </div>

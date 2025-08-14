@@ -8,12 +8,12 @@ const getArtworkDetails = async (id: string) => {
   console.log(`Fetching artwork with id: ${id}`);
   return {
     id: '1',
-    title: '색수차',
-    artistName: '제인 도',
+    title: 'xxx',
+    artistName: '홍길동',
     imageUrl: 'https://placehold.co/800x800.png',
     aiHint: 'abstract painting',
-    description: '도시 생활의 아름다운 혼돈을 표현하는 색과 빛의 생생한 탐구. 캔버스에 유화와 아크릴을 혼합하여 제작된 이 작품은 보는 이로 하여금 부조화 속에서 조화를 찾도록 초대합니다.',
-    artistBio: '제인 도는 뉴욕을 기반으로 활동하는 현대 미술가입니다. 그녀의 작업은 도시 환경과 그 안의 인간 조건에 대한 추상적 표현에 중점을 둡니다. 그녀는 여러 국제 갤러리에서 소개되었습니다.',
+    description: 'xxx',
+    artistBio: 'xxx',
     medium: '캔버스에 유채',
     dimensions: '60cm x 90cm',
     price: 1500000,

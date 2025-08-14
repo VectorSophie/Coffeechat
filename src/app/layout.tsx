@@ -2,10 +2,11 @@ import type {Metadata} from 'next';
 import './globals.css';
 import { cn } from '@/lib/utils';
 import { Header } from '@/components/layout/header';
+import { Footer } from '@/components/layout/footer';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'ESG 커피 커넥트',
+  title: '울림아트',
   description: '한 잔의 커피로 더 나은 세상을 만듭니다.',
 };
 
@@ -24,6 +25,7 @@ export default function RootLayout({
       <body className={cn('font-body antialiased h-full flex flex-col')}>
         <Header />
         <main className="flex-1">{children}</main>
+        <Footer />
         <Toaster />
       </body>
     </html>
