@@ -1,20 +1,30 @@
-# **App Name**: ESG Coffee Connect
+앱 이름: 울림아트
+핵심 기능:
 
-## Core Features:
+사용자 프로필: LinkedIn 스타일의 정보를 표시하여 커뮤니티 상호작용을 지원합니다.
 
-- User Profiles: Display user profiles with LinkedIn-style information for community interaction.
-- Artwork Exhibition: Enable users to browse and view available exhibition pieces.
-- Event Scheduling: Provide a calendar interface for scheduling and booking coffee chats and ESG events.
-- Google Meet Integration: Integrate with Google Meet for virtual meetings and events. Start/stop meetings and record attendance. User access via existing Google account
-- Direct Messaging: Allow users to send messages.
-- Artist Contact Feature: Allow a way for interested parties to contact the artist exhibiting.
+작품 전시: 사용자가 전시 작품을 탐색하고 감상할 수 있도록 합니다.
 
-## Style Guidelines:
+이벤트 일정 관리: 커피 챗 및 ESG 관련 이벤트 예약과 관리를 위한 캘린더 인터페이스 제공.
 
-- Primary color: Soft teal (#70A1AF) to represent growth and inclusivity.
-- Background color: Light beige (#F5F5DC) to provide a neutral and welcoming canvas.
-- Accent color: Warm gold (#D4AF37) to highlight important actions and elements.
-- Body and headline font: 'PT Sans', a humanist sans-serif, offering a balance of modernity and approachability, suitable for both headings and body text, fostering clear communication and an inclusive environment.
-- Use inclusive icons that are easily understandable for users with disabilities, ensuring a welcoming and accessible interface.
-- Emphasize a clean and intuitive layout with clear navigation to ensure easy access for all users, including those with disabilities, promoting a seamless and inclusive user experience.
-- Implement subtle, accessible animations to provide visual cues and feedback without causing distraction or discomfort to users with sensory sensitivities.
+Google Meet 연동: 가상 회의 및 이벤트를 위한 Google Meet 통합. 회의 시작/종료 및 출석 기록 가능. 기존 Google 계정으로 접근.
+
+직접 메시지: 사용자 간 메시지 전송 기능 제공.
+
+작가 연락 기능: 전시에 관심 있는 사람들이 작가에게 연락할 수 있는 방법 제공.
+
+스타일 가이드라인:
+
+주요 색상: 연한 청록색 (#70A1AF) – 성장과 포용성을 상징
+
+배경 색상: 연한 베이지 (#F5F5DC) – 중립적이고 환영하는 느낌 제공
+
+포인트 색상: 따뜻한 금색 (#D4AF37) – 중요한 액션 및 요소 강조
+
+본문 및 제목 글꼴: 'PT Sans' – 현대적이면서 접근성이 좋은 휴머니스트 산세리프 글꼴로, 제목과 본문 모두 명확한 커뮤니케이션과 포용적 환경 조성에 적합
+
+아이콘: 장애가 있는 사용자를 포함한 모든 사용자에게 이해하기 쉬운 포용적 아이콘 사용
+
+레이아웃: 깨끗하고 직관적인 구조 강조, 명확한 내비게이션으로 모든 사용자, 특히 장애가 있는 사용자도 쉽게 접근 가능
+
+애니메이션: 주의를 산만하게 하지 않으면서도 시각적 신호와 피드백을 제공하는 미묘하고 접근 가능한 애니메이션 적용
