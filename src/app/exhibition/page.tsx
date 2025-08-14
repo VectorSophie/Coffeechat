@@ -21,22 +21,18 @@ const artworks: Artwork[] = [
   { id: '17', title: 'qqq', artistName: '윤봉길', imageUrl: '/images/17.jpg', aiHint: 'ceramic', description: 'qqq', medium: '도자기', dimensions: '다양함', price: 2300000 },
 ];
 
-
 export default function ExhibitionPage() {
   return (
-    <div className="container mx-auto px-4 py-8">
+    <div className="min-h-screen overflow-y-auto px-4 py-8 container mx-auto">
       <h1 className="text-4xl font-bold mb-2 font-headline">예술 작품 전시회</h1>
       <p className="text-lg text-muted-foreground mb-4">
         재능 있는 커뮤니티 예술가들의 독특한 작품을 만나보세요.
       </p>
 
-      {/* Scrollable container */}
-      <div className="h-[80vh] overflow-y-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          {artworks.map((artwork) => (
-            <ArtworkCard key={artwork.id} artwork={artwork} />
-          ))}
-        </div>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        {artworks.map((artwork) => (
+          <ArtworkCard key={artwork.id} artwork={artwork} />
+        ))}
       </div>
     </div>
   );
